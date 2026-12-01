@@ -6,6 +6,8 @@ An independent macOS desktop workspace for your existing OpenClaw installation. 
 
 **OpenClaw+ is an unofficial project, not the official OpenClaw application.** This source builds **0.8.0-preview.6** for Apple Silicon macOS. It does not include an OpenClaw installation or model weights.
 
+This standalone project informs Sagekeel CORE, an AI performance engine under active development; this repository is not a release of CORE.
+
 ## What you can do
 
 - Start or continue conversations, review tool activity, attach supported files and answer asynchronous questions.
