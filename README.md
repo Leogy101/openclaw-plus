@@ -22,6 +22,10 @@ This standalone project informs Sagekeel CORE, an AI performance engine under ac
 
 Light and dark themes, resizable panes, native menus and keyboard navigation are included. Registration, profiling and routing are separate: profiling never changes agent assignments, and live routing remains unavailable.
 
+![OpenClaw+ desktop app showing The Office and a simulated delegation](docs/screenshots/openclaw-plus-office.png)
+
+*The Office in an isolated demo with synthetic conversations and agent activity.*
+
 ## Before you start
 
 The preview supports **Apple Silicon macOS** and an existing local OpenClaw gateway. Live connection support currently requires:
